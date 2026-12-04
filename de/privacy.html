@@ -101,7 +101,7 @@
   <main>
     <div class="container">
       <h1>Datenschutzerklärung</h1>
-      <p class="subtitle"><strong>Zuletzt aktualisiert:</strong> November 2026</p>
+      <p class="subtitle"><strong>Zuletzt aktualisiert:</strong> Dezember 2026</p>
 
       <div class="card">
         <p class="muted" style="margin:0;">
@@ -206,19 +206,29 @@
       <p>Wenn Sie Ihr Konto erstellen, erfassen wir, aus welcher Kampagne die Installation der App stammt, damit wir wissen, welche Kampagnen uns Sportler bringen:</p>
       <ul>
         <li><strong>iOS:</strong> ein Attributions-Token von Apple, das Apple für uns in die Kennungen der Apple-Search-Ads-Kampagne übersetzt, über die Sie gekommen sind, oder in „keine Kampagne“.</li>
-        <li><strong>Android:</strong> der Installations-Referrer von Google Play, der den Link oder die Kampagne angibt, über die Sie die App installiert haben. Wenn Sie über eine Meta-Anzeige (Instagram oder Facebook) gekommen sind, enthält er die Kennungen der Kampagne, der Anzeigengruppe und der Anzeige.</li>
+        <li><strong>Android:</strong> der Installations-Referrer von Google Play, der den Link oder die Kampagne angibt, über die Sie die App installiert haben. Wenn Sie über eine Meta-Anzeige (Instagram oder Facebook) oder eine ChatGPT-Anzeige gekommen sind, enthält er die Kennungen der Kampagne, der Anzeigengruppe und der Anzeige und bei ChatGPT auch die des Klicks.</li>
       </ul>
       <p class="muted">Diese Daten werden nicht an Dritte weitergegeben und enthalten weder Ihren Namen noch Ihre E-Mail-Adresse.</p>
 
-      <h3 style="margin-top:14px;">3.5 Anzeigenmessung mit Meta (nur Android und nur mit Ihrer Einwilligung)</h3>
-      <p>Wenn Sie die App über eine Meta-Anzeige installiert haben, fragen wir Sie einmal, ob wir diese Anzeige messen dürfen. Nur wenn Sie zustimmen, sendet die App an Meta:</p>
+      <h3 id="ad-measurement" style="margin-top:14px;">3.5 Anzeigenmessung (nur mit Ihrer Einwilligung)</h3>
+      <p>Um zu wissen, welche Anzeigen uns Sportlerinnen und Sportler bringen, fragen wir Sie, ob wir die Anzeige messen dürfen, über die Sie gekommen sind. Wir fragen bei der Kontoerstellung: unter iOS alle; unter Android nur, wenn Sie die App über eine Meta-Anzeige (Instagram oder Facebook) oder eine ChatGPT-Anzeige installiert haben. Das Kästchen ist nicht angekreuzt, und wenn Sie nicht zustimmen, funktioniert die App genauso.</p>
+      <p><strong>Tenjin.</strong> Wenn Sie zustimmen, sendet die App an Tenjin, das Unternehmen, das unsere Kampagnen in unserem Auftrag misst:</p>
+      <ul>
+        <li>Dass Sie die App installiert und geöffnet haben</li>
+        <li>Die Werbe-ID Ihres Geräts und weitere technische Kennungen der App (unter Android die App-Set-ID, unter iOS die Kennung für Anbieter)</li>
+        <li>Unter Android den Installations-Referrer von Google Play (Abschnitt 3.4)</li>
+        <li>Grundlegende technische Geräteinformationen (Modell, Betriebssystemversion, Sprache, Zeitzone) und die IP-Adresse, über die sich das Gerät verbindet</li>
+      </ul>
+      <p>Unter iOS bittet Apple Sie zusätzlich zu Ihrer Einwilligung in der App um die Erlaubnis für das Tracking. Tenjin wird nur aktiviert, wenn Sie beidem zustimmen.</p>
+      <p><strong>OpenAI.</strong> Wenn Sie über eine ChatGPT-Anzeige gekommen sind, teilt Tenjin OpenAI mit, dass die Installation von dieser Anzeige stammt, zusammen mit den technischen Kennungen, die nötig sind, um sie dem Klick zuzuordnen.</p>
+      <p><strong>Meta.</strong> Wenn Sie die App unter Android über eine Meta-Anzeige installiert haben, sendet die App außerdem an Meta:</p>
       <ul>
         <li>Dass Sie die App installiert und geöffnet haben, und über welche Anzeige</li>
         <li>Einige Nutzungsmeilensteine: Kontoerstellung, Ihre erste Analyse, Verbindung eines Trainingskontos sowie Start der Testphase oder Abschluss eines Abos</li>
         <li>Die Werbe-ID Ihres Geräts und eine anonyme Kennung, die vom Meta-Kit erzeugt wird</li>
         <li>Grundlegende technische Geräteinformationen (Modell, Betriebssystemversion, Sprache, Zeitzone)</li>
       </ul>
-      <p class="muted">Ihren Namen, Ihre E-Mail-Adresse, Ihren Standort sowie Trainings- oder Gesundheitsdaten senden wir nie an Meta. Wenn Sie nicht zustimmen, funktioniert die App genauso.</p>
+      <p class="muted">Ihren Namen, Ihre E-Mail-Adresse, Ihren GPS-Standort sowie Trainings- oder Gesundheitsdaten senden wir nie an Tenjin, OpenAI oder Meta.</p>
 
       <h3 id="to-garmin" style="margin-top:14px;">3.6 Daten, die wir an Garmin senden</h3>
       <p>
@@ -253,7 +263,7 @@
         <li>Um die technische Funktionsfähigkeit und Sicherheit zu gewährleisten</li>
         <li>Um technischen Support zu leisten, von Ihnen gemeldete Probleme zu analysieren und zu beheben und die Qualität des Dienstes zu überprüfen, auch mithilfe KI-gestützter Werkzeuge (siehe Abschnitt 6.1)</li>
         <li>Wissen, aus welchen Kampagnen neue Konten stammen, um besser in sie zu investieren</li>
-        <li>Mit Ihrer Einwilligung: Messung der Wirksamkeit unserer Anzeigen bei Meta</li>
+        <li>Mit Ihrer Einwilligung: Messung der Wirksamkeit unserer Anzeigen bei Meta und ChatGPT</li>
       </ul>
 
       <h2 id="legal-basis">5. Rechtsgrundlagen der Verarbeitung</h2>
@@ -262,7 +272,7 @@
         <li><strong>Vertragserfüllung:</strong> Erbringung der von Ihnen angeforderten Dienste</li>
         <li><strong>Ihre Einwilligung:</strong> für optionale Daten und Integrationen von Drittanbietern</li>
         <li><strong>Berechtigte Interessen:</strong> Verbesserung und Absicherung des Dienstes</li>
-        <li><strong>Ihre Einwilligung:</strong> Anzeigenmessung mit Meta (Abschnitt 3.5)</li>
+        <li><strong>Ihre Einwilligung:</strong> Anzeigenmessung mit Tenjin, OpenAI und Meta (Abschnitt 3.5)</li>
         <li><strong>Ihre ausdrückliche Einwilligung:</strong> Verarbeitung der von Garmin erhaltenen Daten mit künstlicher Intelligenz, einschließlich Daten, die als Gesundheitsdaten gelten können (Abschnitt 6.2), sowie Übermittlung von Einheiten und Routen an Garmin (Abschnitt 3.6)</li>
         <li><strong>Berechtigte Interessen:</strong> Wissen, aus welcher Kampagne jedes neue Konto stammt (Akquisitionsdaten, Abschnitt 3.4)</li>
         <li><strong>Berechtigte Interessen:</strong> Erkennen und Beheben von Abstürzen der App (Absturzberichte, Abschnitt 3.7)</li>
@@ -325,7 +335,9 @@
         <li>KI-Werkzeuge für Support und Verbesserung des Dienstes (Anthropic, Abschnitt 6.1)</li>
         <li>Die Trainingsplattformen, die Sie verbinden (Garmin, Hammerhead, Wahoo, Intervals.icu, Strava), von denen wir Ihre Aktivitäten erhalten</li>
         <li>Garmin (Garmin International, Inc. und Garmin Würzburg GmbH), wenn Sie Ihr Garmin-Konto verbinden und die Übermittlung von Einheiten und Routen erlauben (Abschnitt 3.6)</li>
-        <li>Meta Platforms Ireland Ltd., nur wenn Sie der Anzeigenmessung zustimmen (Abschnitt 3.5). Für die Erhebung und Übermittlung dieser Daten sind Trainara und Meta gemeinsam Verantwortliche; danach verarbeitet Meta sie als Verantwortlicher nach seiner eigenen Datenschutzrichtlinie</li>
+        <li>Tenjin, Inc. (Vereinigte Staaten), nur wenn Sie der Anzeigenmessung zustimmen (Abschnitt 3.5). Tenjin misst unsere Kampagnen als Auftragsverarbeiter, in unserem Auftrag und nach unseren Weisungen</li>
+        <li>OpenAI als Werbeplattform von ChatGPT, nur wenn Sie der Anzeigenmessung zustimmen und über eine seiner Anzeigen gekommen sind (Abschnitt 3.5). OpenAI verarbeitet diese Daten als Verantwortlicher nach seiner eigenen Datenschutzrichtlinie</li>
+        <li>Meta Platforms Ireland Ltd., nur wenn Sie der Anzeigenmessung zustimmen und unter Android über eine seiner Anzeigen gekommen sind (Abschnitt 3.5). Für die Erhebung und Übermittlung dieser Daten sind Trainara und Meta gemeinsam Verantwortliche; danach verarbeitet Meta sie als Verantwortlicher nach seiner eigenen Datenschutzrichtlinie</li>
       </ul>
       <p>Alle Dritten unterliegen angemessenen Datenschutzpflichten.</p>
 
@@ -334,6 +346,7 @@
       <p>Soweit erforderlich, werden solche Übermittlungen durch geeignete rechtliche Mechanismen wie Standardvertragsklauseln abgesichert.</p>
 
       <p>Mit Meta geteilte Daten können auf Grundlage des EU-US-Datenschutzrahmens (Data Privacy Framework) in die USA übermittelt werden.</p>
+      <p>Tenjin verarbeitet die Daten der Anzeigenmessung in den USA auf Grundlage der von der Europäischen Kommission genehmigten Standardvertragsklauseln. Die Daten, die OpenAI über seine Anzeigen erhält, können ebenfalls in den USA verarbeitet werden, mit den entsprechenden rechtlichen Garantien.</p>
       <p>Einheiten und Routen, die Sie an Garmin senden, können gemäß der Datenschutzerklärung von Garmin außerhalb des EWR verarbeitet werden.</p>
       <p>Mit Firebase verarbeitete Daten (Push-Benachrichtigungen und Absturzberichte) können auf Grundlage des EU-US-Datenschutzrahmens (Data Privacy Framework) in die USA übermittelt werden.</p>
 
@@ -343,7 +356,7 @@
         sofern nicht eine längere Aufbewahrung gesetzlich vorgeschrieben ist.
       </p>
 
-      <p>Akquisitionsdaten und die Aufzeichnung Ihrer Antwort zur Anzeigenmessung werden aufbewahrt, solange Ihr Konto besteht.</p>
+      <p>Akquisitionsdaten und die Aufzeichnung Ihrer Antwort zur Anzeigenmessung werden aufbewahrt, solange Ihr Konto besteht. Tenjin bewahrt die Messdaten für den in unserem Vertrag festgelegten Zeitraum auf und löscht sie danach.</p>
       <p>Wenn Sie Ihr Konto löschen, löschen wir Ihre personenbezogenen Daten. Wir bewahren lediglich eine anonyme statistische Zusammenfassung der Löschung auf (Woche der Registrierung, Plattform, Kanal, über den Sie zu uns gekommen sind, Abostatus, die in der App abgeschlossenen Schritte und, falls Sie ihn angeben, den Grund), ohne Angaben, die Sie identifizieren könnten, um zu verstehen, warum Nutzer gehen, und den Dienst zu verbessern.</p>
       <p>
         Wenn Sie ein Trainingskonto trennen oder Trainara den Zugriff über Garmin entziehen, erhalten wir keine neuen Aktivitäten mehr und senden keine Einheiten mehr. Bereits importierte Einheiten bleiben in Ihrem Verlauf, weil sie Teil Ihres Trainings sind, bis Sie uns um ihre Löschung bitten oder Ihr Konto löschen.
@@ -370,9 +383,9 @@
       <p class="muted">Kein System kann jedoch hundertprozentige Sicherheit garantieren.</p>
 
       <h2 id="cookies">12. Cookies und Tracking</h2>
-      <p>Trainara verwendet keine Cookies. Unter iOS verwendet die App keine Tracking-Technologien.</p>
-      <p>Unter Android enthält die App das Software Development Kit (SDK) von Meta für die in Abschnitt 3.5 beschriebene Anzeigenmessung. Es bleibt ausgeschaltet und sendet nichts, bis Sie Ihre Einwilligung geben, um die nur gebeten wird, wer die App über eine Meta-Anzeige installiert hat.</p>
-      <p>Sie können Ihre Einwilligung jederzeit unter <em>Athleten-Einstellungen → Datenschutz → Anzeigenmessung</em> widerrufen. Ab dann sendet die App keine Daten mehr an Meta; der Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung. Wenn Sie zustimmen, teilt auch unser Abo-Anbieter (RevenueCat) Meta mit, wenn Sie Ihre Testphase oder Ihr Abo starten.</p>
+      <p>Trainara verwendet keine Cookies.</p>
+      <p>Für die in Abschnitt 3.5 beschriebene Anzeigenmessung enthält die App das Software Development Kit (SDK) von Tenjin, unter Android und iOS, und unter Android außerdem das von Meta. Sie bleiben ausgeschaltet und senden nichts, bis Sie Ihre Einwilligung geben. Unter iOS braucht Tenjin zusätzlich Ihre Erlaubnis für das Tracking im Hinweis von Apple.</p>
+      <p>Sie können Ihre Einwilligung jederzeit unter <em>Athleten-Einstellungen → Datenschutz → Anzeigenmessung</em> widerrufen. Ab dann sendet die App keine Daten mehr an Tenjin und Meta; der Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung. Unter iOS können Sie die Tracking-Erlaubnis auch in den Einstellungen Ihres iPhones widerrufen (<em>Datenschutz &amp; Sicherheit → Tracking</em>). Wenn Sie zustimmen, teilt auch unser Abo-Anbieter (RevenueCat) Meta mit, wenn Sie Ihre Testphase oder Ihr Abo starten.</p>
 
       <h2 id="changes">13. Änderungen dieser Datenschutzerklärung</h2>
       <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren.</p>
@@ -404,7 +417,7 @@
         <li>Amazon Web Services (Spanien): Cloud-Infrastruktur und Speicherung.</li>
         <li>OpenAI (Vereinigte Staaten): Verarbeitung mit künstlicher Intelligenz, nur mit Ihrer ausdrücklichen Einwilligung und auf Grundlage von Standardvertragsklauseln.</li>
       </ul>
-      <p>Garmin-Daten werden an keinen anderen Dienstleister und keine andere Plattform weitergegeben, auch nicht an Anthropic, Google (Firebase), Meta, RevenueCat oder die anderen Trainingsplattformen, die Sie gegebenenfalls verbinden. Wir verkaufen Garmin-Daten niemals.</p>
+      <p>Garmin-Daten werden an keinen anderen Dienstleister und keine andere Plattform weitergegeben, auch nicht an Anthropic, Google (Firebase), Meta, Tenjin, RevenueCat oder die anderen Trainingsplattformen, die Sie gegebenenfalls verbinden. Wir verkaufen Garmin-Daten niemals.</p>
 
       <h3 id="garmin-consent" style="margin-top:14px;">15.6 Information und Einwilligung</h3>
       <p>Bevor Sie Ihr Konto verbinden, erklärt Ihnen die App, welche Garmin-Daten wir erhalten und wofür wir sie verwenden. Anschließend erlauben Sie die Verbindung auf dem Bildschirm von Garmin selbst. Bevor wir Garmin-Daten mit künstlicher Intelligenz verarbeiten und bevor wir erstmals Einheiten oder Routen an Garmin senden, bitten wir Sie um Ihre ausdrückliche Einwilligung. Sie können Ihre Einwilligung jederzeit widerrufen: in den Datenschutzeinstellungen der App, indem Sie Ihr Garmin-Konto unter „Verknüpfte Konten“ trennen, oder indem Sie Trainara den Zugriff über Garmin Connect entziehen.</p>
