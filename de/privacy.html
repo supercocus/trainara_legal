@@ -251,6 +251,17 @@
       </ul>
       <p class="muted">Der Bericht enthält weder Ihren Namen noch Ihre E-Mail-Adresse, Ihren Standort oder Ihre Trainings- oder Gesundheitsdaten. Google bewahrt Absturzberichte 90 Tage lang auf.</p>
 
+      <h3 id="training-location" style="margin-top:14px;">3.8 Wo Sie trainieren und das Wetter für Ihre Einheiten</h3>
+      <p>Um Ihnen das Wetter zur Uhrzeit Ihrer Einheit im Freien zu nennen, verwenden wir einen ungefähren Ort, an dem Sie trainieren. Wir nehmen den ersten verfügbaren aus dieser Liste:</p>
+      <ul>
+        <li><strong>Den ungefähren Standort Ihres Geräts</strong>, nur wenn Sie uns die Erlaubnis geben. Die App liest ihn, während Sie sie nutzen, niemals im Hintergrund. Wir speichern nur den letzten und verwenden ihn 72 Stunden lang.</li>
+        <li><strong>Die Gegend, in der Sie normalerweise trainieren</strong>, wenn Sie sie uns nennen (eine Adresse, einen Ort oder beides). Um sie in Koordinaten umzuwandeln, senden wir diesen Text an Stadia Maps und speichern den Text und die Koordinaten.</li>
+        <li><strong>Den Startpunkt Ihrer letzten Ausfahrt im Freien</strong> innerhalb der letzten 60 Tage. Stammt diese Ausfahrt von Garmin, verwenden wir sie nur, wenn Sie die Einwilligung nach Abschnitt 6.2 erteilt haben.</li>
+      </ul>
+      <p>Wir runden diese Koordinaten auf etwa 1 km, und nur diese gerundeten Koordinaten werden an OpenWeather gesendet, um die Vorhersage zu erhalten. Die künstliche Intelligenz erhält diese Koordinaten nie: Der Coach erhält die Vorhersage (Regen, Wind, Temperatur und Tageslicht) und, wenn Sie ihn danach fragen oder ihn bitten, eine andere Gegend zu verwenden, woher sie stammt: Ihr Gerät, die Gegend, die Sie uns genannt haben (mit dem Namen, den Sie geschrieben haben), oder das Datum Ihrer letzten Ausfahrt. Sie können den Coach auch bitten, statt des Standorts Ihres Geräts eine Gegend zu verwenden, zum Beispiel für einige Tage auf Reisen.</p>
+      <p>Außerdem senden wir Punkte der Routen, die Sie planen, an OpenWeather und Stadia Maps, um Ihnen die Vorhersage und den Straßenbelag dieser Routen zu nennen. Und um die Anstiege Ihrer Aktivitäten und Routen zu benennen, senden wir Stadia Maps und OpenCage den Gipfel und den Verlauf jedes Anstiegs.</p>
+      <p class="muted">Keiner dieser Dienstleister erhält Ihren Namen, Ihre E-Mail-Adresse oder eine Kennung Ihres Kontos. Sie können die Standortberechtigung jederzeit in den Einstellungen Ihres Geräts widerrufen.</p>
+
       <h2 id="how-we-use">4. Wie wir Ihre Daten verwenden</h2>
       <p>Ihre Daten werden für folgende Zwecke verarbeitet:</p>
       <ul>
@@ -264,6 +275,7 @@
         <li>Um technischen Support zu leisten, von Ihnen gemeldete Probleme zu analysieren und zu beheben und die Qualität des Dienstes zu überprüfen, auch mithilfe KI-gestützter Werkzeuge (siehe Abschnitt 6.1)</li>
         <li>Wissen, aus welchen Kampagnen neue Konten stammen, um besser in sie zu investieren</li>
         <li>Mit Ihrer Einwilligung: Messung der Wirksamkeit unserer Anzeigen bei Meta und ChatGPT</li>
+        <li>Um Ihnen das Wetter für Ihre Einheiten im Freien und die Routen, die Sie planen, zu nennen und die Anstiege zu benennen, die Sie fahren (Abschnitt 3.8)</li>
       </ul>
 
       <h2 id="legal-basis">5. Rechtsgrundlagen der Verarbeitung</h2>
@@ -276,6 +288,8 @@
         <li><strong>Ihre ausdrückliche Einwilligung:</strong> Verarbeitung der von Garmin erhaltenen Daten mit künstlicher Intelligenz, einschließlich Daten, die als Gesundheitsdaten gelten können (Abschnitt 6.2), sowie Übermittlung von Einheiten und Routen an Garmin (Abschnitt 3.6)</li>
         <li><strong>Berechtigte Interessen:</strong> Wissen, aus welcher Kampagne jedes neue Konto stammt (Akquisitionsdaten, Abschnitt 3.4)</li>
         <li><strong>Berechtigte Interessen:</strong> Erkennen und Beheben von Abstürzen der App (Absturzberichte, Abschnitt 3.7)</li>
+        <li><strong>Vertragserfüllung:</strong> die Wettervorhersage für Ihre Einheiten und Routen und die Namen Ihrer Anstiege (Abschnitt 3.8)</li>
+        <li><strong>Ihre Einwilligung:</strong> der Standort Ihres Geräts, über die Berechtigung des Betriebssystems (Abschnitt 3.8)</li>
       </ul>
       <p>Soweit die Verarbeitung auf Ihrer Einwilligung beruht, können Sie diese jederzeit widerrufen.</p>
 
@@ -338,6 +352,9 @@
         <li>Tenjin, Inc. (Vereinigte Staaten), nur wenn Sie der Anzeigenmessung zustimmen (Abschnitt 3.5). Tenjin misst unsere Kampagnen als Auftragsverarbeiter, in unserem Auftrag und nach unseren Weisungen</li>
         <li>OpenAI als Werbeplattform von ChatGPT, nur wenn Sie der Anzeigenmessung zustimmen und über eine seiner Anzeigen gekommen sind (Abschnitt 3.5). OpenAI verarbeitet diese Daten als Verantwortlicher nach seiner eigenen Datenschutzrichtlinie</li>
         <li>Meta Platforms Ireland Ltd., nur wenn Sie der Anzeigenmessung zustimmen und unter Android über eine seiner Anzeigen gekommen sind (Abschnitt 3.5). Für die Erhebung und Übermittlung dieser Daten sind Trainara und Meta gemeinsam Verantwortliche; danach verarbeitet Meta sie als Verantwortlicher nach seiner eigenen Datenschutzrichtlinie</li>
+        <li>OpenWeather Ltd. (Vereinigtes Königreich), die uns die Wettervorhersage anhand gerundeter Koordinaten oder von Punkten einer Route liefert (Abschnitt 3.8)</li>
+        <li>Stadia Maps, Inc. (Vereinigte Staaten), die die Gegend, in der Sie trainieren, in Koordinaten umwandelt und uns den Straßenbelag Ihrer Routen und die Namen von Anstiegen liefert (Abschnitt 3.8)</li>
+        <li>OpenCage GmbH (Deutschland), die uns den Namen des Ortes liefert, der dem Gipfel eines Anstiegs am nächsten liegt (Abschnitt 3.8)</li>
       </ul>
       <p>Alle Dritten unterliegen angemessenen Datenschutzpflichten.</p>
 
@@ -349,6 +366,7 @@
       <p>Tenjin verarbeitet die Daten der Anzeigenmessung in den USA auf Grundlage der von der Europäischen Kommission genehmigten Standardvertragsklauseln. Die Daten, die OpenAI über seine Anzeigen erhält, können ebenfalls in den USA verarbeitet werden, mit den entsprechenden rechtlichen Garantien.</p>
       <p>Einheiten und Routen, die Sie an Garmin senden, können gemäß der Datenschutzerklärung von Garmin außerhalb des EWR verarbeitet werden.</p>
       <p>Mit Firebase verarbeitete Daten (Push-Benachrichtigungen und Absturzberichte) können auf Grundlage des EU-US-Datenschutzrahmens (Data Privacy Framework) in die USA übermittelt werden.</p>
+      <p>Die Koordinaten und Routenpunkte, die wir an OpenWeather (Vereinigtes Königreich, ein Land mit Angemessenheitsbeschluss der Europäischen Kommission) und an Stadia Maps (Vereinigte Staaten) senden, können außerhalb des EWR verarbeitet werden, mit den entsprechenden rechtlichen Garantien.</p>
 
       <h2 id="retention">9. Speicherdauer</h2>
       <p>
@@ -356,6 +374,7 @@
         sofern nicht eine längere Aufbewahrung gesetzlich vorgeschrieben ist.
       </p>
 
+      <p>Vom Standort Ihres Geräts speichern wir nur den letzten, bis ein neuer ihn ersetzt oder Sie Ihr Konto löschen. Die Gegend, in der Sie normalerweise trainieren, speichern wir, bis Sie sie entfernen oder Ihr Konto löschen.</p>
       <p>Akquisitionsdaten und die Aufzeichnung Ihrer Antwort zur Anzeigenmessung werden aufbewahrt, solange Ihr Konto besteht. Tenjin bewahrt die Messdaten für den in unserem Vertrag festgelegten Zeitraum auf und löscht sie danach.</p>
       <p>Wenn Sie Ihr Konto löschen, löschen wir Ihre personenbezogenen Daten. Wir bewahren lediglich eine anonyme statistische Zusammenfassung der Löschung auf (Woche der Registrierung, Plattform, Kanal, über den Sie zu uns gekommen sind, Abostatus, die in der App abgeschlossenen Schritte und, falls Sie ihn angeben, den Grund), ohne Angaben, die Sie identifizieren könnten, um zu verstehen, warum Nutzer gehen, und den Dienst zu verbessern.</p>
       <p>
@@ -402,7 +421,7 @@
       <p>Wenn Sie Ihr Garmin-Konto verbinden, sendet uns Garmin die Aktivitäten, die Sie ab diesem Zeitpunkt aufzeichnen: die Daten der Aktivität (Leistung, Herzfrequenz, Trittfrequenz, Geschwindigkeit, GPS-Standort und Höhe), ihre Zusammenfassung, die Originaldatei der Aktivität und das Modell Ihres Geräts. Wir erhalten sie direkt von Garmin über das offizielle Garmin Connect Developer Program.</p>
 
       <h3 id="garmin-use" style="margin-top:14px;">15.2 Wie wir Garmin-Daten verwenden</h3>
-      <p>Wir verwenden Garmin-Daten ausschließlich, um Ihnen den Dienst zu erbringen: um jede Einheit zu analysieren, Ihre Form und Ermüdung zu aktualisieren, Ihren Trainings- und Ernährungsplan anzupassen und Ihnen im Coach-Chat zu antworten. Wenn Sie es erlauben, senden wir außerdem die Einheiten und Routen Ihres Plans an Ihr Garmin-Connect-Konto (Abschnitt 3.6).</p>
+      <p>Wir verwenden Garmin-Daten ausschließlich, um Ihnen den Dienst zu erbringen: um jede Einheit zu analysieren, Ihre Form und Ermüdung zu aktualisieren, Ihren Trainings- und Ernährungsplan anzupassen und Ihnen im Coach-Chat zu antworten. Wenn Sie es erlauben, senden wir außerdem die Einheiten und Routen Ihres Plans an Ihr Garmin-Connect-Konto (Abschnitt 3.6). Außerdem verwenden wir den Startpunkt Ihrer letzten Ausfahrt, um Ihnen das Wetter für Ihre Einheiten zu nennen, und die Anstiege Ihrer Aktivitäten, um sie zu benennen (Abschnitt 3.8).</p>
 
       <h3 id="garmin-ai" style="margin-top:14px;">15.3 Künstliche Intelligenz</h3>
       <p>Trainara verarbeitet Garmin-Daten mit künstlicher Intelligenz (OpenAI), um die Analysen Ihrer Einheiten, Ihren Plan und die Antworten des Coachs zu erstellen, wie in unserer Transparenzerklärung zur künstlichen Intelligenz (Abschnitt 6.2) beschrieben. Wir tun dies nur mit Ihrer ausdrücklichen Einwilligung, um die wir Sie bitten, wenn Sie Ihr Garmin-Konto verbinden. Diese Verarbeitung entfaltet Ihnen gegenüber keine rechtliche Wirkung und beeinträchtigt Sie auch nicht in ähnlicher Weise erheblich.</p>
@@ -416,6 +435,8 @@
         <li>Scalingo (Frankreich): Hosting der Anwendung und ihrer Datenbank.</li>
         <li>Amazon Web Services (Spanien): Cloud-Infrastruktur und Speicherung.</li>
         <li>OpenAI (Vereinigte Staaten): Verarbeitung mit künstlicher Intelligenz, nur mit Ihrer ausdrücklichen Einwilligung und auf Grundlage von Standardvertragsklauseln.</li>
+        <li>OpenWeather (Vereinigtes Königreich): die Wettervorhersage für Ihre Einheiten. Erhält nur den Startpunkt Ihrer letzten Ausfahrt, auf etwa 1 km gerundet, und nur, wenn Sie die Einwilligung nach Abschnitt 6.2 erteilt haben.</li>
+        <li>Stadia Maps (Vereinigte Staaten) und OpenCage (Deutschland): die Namen von Anstiegen. Sie erhalten den Gipfel und den Verlauf der Anstiege Ihrer Aktivitäten, ohne weitere Daten der Aktivität oder Ihres Kontos.</li>
       </ul>
       <p>Garmin-Daten werden an keinen anderen Dienstleister und keine andere Plattform weitergegeben, auch nicht an Anthropic, Google (Firebase), Meta, Tenjin, RevenueCat oder die anderen Trainingsplattformen, die Sie gegebenenfalls verbinden. Wir verkaufen Garmin-Daten niemals.</p>
 

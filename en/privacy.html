@@ -251,6 +251,17 @@
       </ul>
       <p class="muted">The report does not contain your name, email, location, or training or health data. Google keeps crash reports for 90 days.</p>
 
+      <h3 id="training-location" style="margin-top:14px;">3.8 Where you train and the weather for your sessions</h3>
+      <p>To tell you the weather at the time of your outdoor session, we use an approximate location of where you train. We take the first one available of these:</p>
+      <ul>
+        <li><strong>The approximate location of your device</strong>, only if you give us permission. The app reads it while you use it, never in the background. We keep only the latest one and use it for 72 hours.</li>
+        <li><strong>The area where you usually train</strong>, if you tell us (an address, a town, or both). To turn it into coordinates we send that text to Stadia Maps, and we keep the text and the coordinates.</li>
+        <li><strong>The starting point of your last outdoor ride</strong> in the last 60 days. If that ride comes from Garmin, we use it only if you gave the consent described in section 6.2.</li>
+      </ul>
+      <p>We round these coordinates to about 1 km, and only those rounded coordinates are sent to OpenWeather to get the forecast. Artificial intelligence never receives those coordinates: the coach receives the forecast (rain, wind, temperature and daylight) and, if you ask it about the forecast or ask it to use another area, where it comes from: your device, the area you told us (with the name you wrote) or the date of your last ride. You can also ask the coach to use an area instead of your device's location, for example for a few days while travelling.</p>
+      <p>In addition, to give you the forecast and the road surface of the routes you plan, we send points of those routes to OpenWeather and Stadia Maps. And to name the climbs in your activities and routes, we send Stadia Maps and OpenCage the summit and the path of each climb.</p>
+      <p class="muted">None of these providers receives your name, your email or any identifier of your account. You can withdraw the location permission at any time in your device settings.</p>
+
       <h2 id="how-we-use">4. How we use your data</h2>
       <p>Your data are processed for the following purposes:</p>
       <ul>
@@ -264,6 +275,7 @@
         <li>To provide technical support, diagnose and fix the problems you report, and review the quality of the service, including with AI-assisted tools (see section 6.1)</li>
         <li>To know which campaigns new accounts come from, so we can invest in them better</li>
         <li>With your consent, to measure the effectiveness of our ads on Meta and ChatGPT</li>
+        <li>To tell you the weather for your outdoor sessions and the routes you plan, and to name the climbs you ride (section 3.8)</li>
       </ul>
 
       <h2 id="legal-basis">5. Legal basis for processing</h2>
@@ -276,6 +288,8 @@
         <li><strong>Your explicit consent:</strong> processing with artificial intelligence of the data we receive from Garmin, including data that may be considered data concerning health (section 6.2), and sending workouts and routes to Garmin (section 3.6)</li>
         <li><strong>Legitimate interests:</strong> knowing which campaign each new account comes from (acquisition data, section 3.4)</li>
         <li><strong>Legitimate interests:</strong> detecting and fixing app crashes (crash reports, section 3.7)</li>
+        <li><strong>Performance of a contract:</strong> the weather forecast for your sessions and routes, and the names of your climbs (section 3.8)</li>
+        <li><strong>Your consent:</strong> the location of your device, through the system permission (section 3.8)</li>
       </ul>
       <p>You may withdraw your consent at any time where processing is based on consent.</p>
 
@@ -338,6 +352,9 @@
         <li>Tenjin, Inc. (United States), only if you agree to ad measurement (section 3.5). It measures our campaigns as a processor, on our behalf and following our instructions</li>
         <li>OpenAI, as the advertising platform of ChatGPT, only if you agree to ad measurement and came from one of its ads (section 3.5). OpenAI processes those data as a controller under its own privacy policy</li>
         <li>Meta Platforms Ireland Ltd., only if you agree to ad measurement and came from one of its ads on Android (section 3.5). For the collection and transmission of those data, Trainara and Meta are joint controllers; from then on, Meta processes them as a controller under its own privacy policy</li>
+        <li>OpenWeather Ltd. (United Kingdom), which gives us the weather forecast from rounded coordinates or points of a route (section 3.8)</li>
+        <li>Stadia Maps, Inc. (United States), which turns the area where you train into coordinates and gives us the road surface of your routes and the names of climbs (section 3.8)</li>
+        <li>OpenCage GmbH (Germany), which gives us the name of the place closest to the summit of a climb (section 3.8)</li>
       </ul>
       <p>All third parties are subject to appropriate data protection obligations.</p>
 
@@ -349,6 +366,7 @@
       <p>Tenjin processes ad measurement data in the United States under the standard contractual clauses approved by the European Commission. The data OpenAI receives through its ads may also be processed in the United States, with the corresponding legal safeguards.</p>
       <p>Workouts and routes you send to Garmin may be processed outside the EEA under Garmin’s privacy policy.</p>
       <p>Data processed with Firebase (push notifications and crash reports) may be transferred to the United States under the EU-U.S. Data Privacy Framework.</p>
+      <p>The coordinates and route points we send to OpenWeather (United Kingdom, a country with an adequacy decision of the European Commission) and to Stadia Maps (United States) may be processed outside the EEA, with the corresponding legal safeguards.</p>
 
       <h2 id="retention">9. Data retention</h2>
       <p>
@@ -356,6 +374,7 @@
         unless a longer retention period is required by law.
       </p>
 
+      <p>Of your device location we keep only the latest one, until another one replaces it or you delete your account. We keep the area where you usually train until you remove it or delete your account.</p>
       <p>Acquisition data and the record of your answer on ad measurement are kept for as long as your account exists. Tenjin keeps measurement data for the period set in our contract with it and then deletes them.</p>
       <p>When you delete your account, we erase your personal data. We keep only an anonymous statistical summary of the deletion (signup week, platform, the channel you came from, subscription status, the app steps you completed and, if you tell us, the reason), with nothing that could identify you, to understand why users leave and improve the service.</p>
       <p>
@@ -402,7 +421,7 @@
       <p>If you connect your Garmin account, Garmin sends us the activities you record from that moment on: the activity data (power, heart rate, cadence, speed, GPS location and altitude), its summary, the original activity file and the model of your device. We receive them directly from Garmin through the official Garmin Connect Developer Program.</p>
 
       <h3 id="garmin-use" style="margin-top:14px;">15.2 How we use Garmin data</h3>
-      <p>We use Garmin data only to provide the service to you: to analyse each session, update your fitness and fatigue, adapt your training and nutrition plan, and answer you in the coach chat. If you authorise it, we also send the workouts and routes of your plan to your Garmin Connect account (section 3.6).</p>
+      <p>We use Garmin data only to provide the service to you: to analyse each session, update your fitness and fatigue, adapt your training and nutrition plan, and answer you in the coach chat. If you authorise it, we also send the workouts and routes of your plan to your Garmin Connect account (section 3.6). We also use the starting point of your last ride, to tell you the weather for your sessions, and the climbs in your activities, to name them (section 3.8).</p>
 
       <h3 id="garmin-ai" style="margin-top:14px;">15.3 Artificial intelligence</h3>
       <p>Trainara processes Garmin data with artificial intelligence (OpenAI) to generate your session analyses, your plan and the coach’s replies, as described in our AI transparency statement (section 6.2). We do this only with your explicit consent, which we ask for when you connect your Garmin account. This processing does not produce legal or similarly significant effects on you.</p>
@@ -416,6 +435,8 @@
         <li>Scalingo (France): hosting of the application and its database.</li>
         <li>Amazon Web Services (Spain): cloud infrastructure and storage.</li>
         <li>OpenAI (United States): artificial intelligence processing, only with your explicit consent and under standard contractual clauses.</li>
+        <li>OpenWeather (United Kingdom): the weather forecast for your sessions. It only receives the starting point of your last ride, rounded to about 1 km, and only if you gave the consent described in section 6.2.</li>
+        <li>Stadia Maps (United States) and OpenCage (Germany): the names of climbs. They receive the summit and the path of the climbs in your activities, with no other data from the activity or your account.</li>
       </ul>
       <p>Garmin data are not shared with any other provider or platform, including Anthropic, Google (Firebase), Meta, Tenjin, RevenueCat or the other training platforms you may connect. We never sell Garmin data.</p>
 
